@@ -223,7 +223,7 @@ For issues or questions, review the Troubleshooting section above.
 Ensure all source files are intact and the directory structure is correct.
 
 ================================================================================
-Version: 1.0
-Last Updated: May 2, 2026
+Version: 2.0
+Last Updated: May 19, 2026
 ================================================================================
 
