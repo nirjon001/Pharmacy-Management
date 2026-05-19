@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build Pharmacy System",
+            "command": "C:\\mingw64\\bin\\gcc.exe",
+            "args": [
+                "-g",
+                "-I${workspaceFolder}\\headers",
+                "${workspaceFolder}\\src\\*.c",
+                "-o",
+                "${workspaceFolder}\\PharmacySystem.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compiles all C files from src folder"
+        },
+        {
+            "type": "shell",
+            "label": "Run Pharmacy System",
+            "command": "${workspaceFolder}\\run.bat",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "detail": "Runs the built PharmacySystem.exe"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+﻿gcc : C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w6
+4-mingw32/bin/ld.exe: C:\Users\nirjo\AppData\Local\Temp\ccGBIu0p.o: in 
+function `main':
+At line:1 char:73
++ ... anagement'; gcc -Wall -Wextra -Wpedantic -g src\main.c -Iheaders -o t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:/mingw64/bin/...unction `main': 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:12:(.text+0x1d): undefined reference to `clear_screen'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:13:(.text+0x22): undefined reference to 
+`display_welcome_banner'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:18:(.text+0x49): undefined reference to `clear_screen'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:23:(.text+0x6a): undefined reference to 
+`pharmacist_login'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:24:(.text+0x73): undefined reference to `pharmacist_menu'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:28:(.text+0x7a): undefined reference to `customer_menu'
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-ming
+w32/bin/ld.exe: C:\Users\nirjo\Desktop\C_Projects_1\Pharmacy 
+Management/src/main.c:32:(.text+0x90): undefined reference to `wait_for_key'
+collect2.exe: error: ld returned 1 exit status
