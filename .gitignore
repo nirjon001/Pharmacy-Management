@@ -1,0 +1,23 @@
+# Build and compiled files
+*.exe
+*.dll
+*.o
+*.obj
+PharmacySystem.exe
+gcc_main_output.txt
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor folders
+.vscode/
+
+# Temporary files
+*.tmp
+
+# Data files (keep if you want them tracked; remove these lines if not)
+# data/*.txt
