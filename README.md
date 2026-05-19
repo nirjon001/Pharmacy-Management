@@ -137,7 +137,8 @@ Happy coding and best of luck managing your pharmacy inventory! 💊
    - drug.h: Drug-related function declarations
    - file_handling.h: File operation declarations
 
-================================================================================
+============================================================
+============================================================
 TROUBLESHOOTING:
 ----------------
 
@@ -167,7 +168,8 @@ SOLUTION:
    - Make sure pharmacylogininfo.txt exists in data/ folder
    - Check for typos
 
-============================================================================================
+============================================================
+============================================================
 QUICK COMPILATION COMMAND:
 --------------------------
 
@@ -177,7 +179,8 @@ taskkill /IM PharmacySystem.exe /F ; cd "C:\Users\YourName\Desktop\C_Projects_1\
 
 Note: Replace "YourName" with your actual Windows username
 
-================================================================================
+============================================================
+============================================================
 FEATURES SUMMARY:
 -----------------
 
@@ -191,7 +194,7 @@ FEATURES SUMMARY:
 ✓ File-based persistent storage
 ✓ Input validation and error handling
 
-================================================================================
+============================================================
 NOTES:
 ------
 
@@ -202,7 +205,7 @@ NOTES:
 5. Each customer session has a separate cart.txt (overwritten each session)
 6. Login credentials should be changed by modifying pharmacylogininfo.txt
 
-================================================================================
+============================================================
 FUTURE ENHANCEMENTS:
 --------------------
 
@@ -215,15 +218,15 @@ Possible improvements for future versions:
 - Stock level alerts
 - Automatic expiry date warnings
 
-================================================================================
+============================================================
 SUPPORT & CONTACT:
 ------------------
 
 For issues or questions, review the Troubleshooting section above.
 Ensure all source files are intact and the directory structure is correct.
 
-================================================================================
+============================================================
 Version: 2.0
 Last Updated: May 19, 2026
-================================================================================
+============================================================
 
